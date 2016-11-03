@@ -1,3 +1,1 @@
-The Files Zenodo app lets you send a file or folder to [Zenodo](http://zenodo.org) (production/live or sandbox) from within ownCloud. Simply click the 'Publish on Zenodo' action button in the filelist.
-
-More thorough documentation coming soon...
+Welcome to the files_zenodo wiki!
